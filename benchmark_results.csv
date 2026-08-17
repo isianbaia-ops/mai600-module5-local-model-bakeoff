@@ -1,0 +1,9 @@
+Model,Model Family,Model Size,Quantization,Runtime,Hardware,Prompt ID,Prompt Type,Response Time Seconds,Tokens Per Second,Memory Use,Output Length Tokens,Output Length Words,Notes,Processor
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P1,Summarization,1.33,115.04,5.55 GB loaded,130,109,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P2,Classification,1.25,115.56,5.55 GB loaded,123,109,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P3,Structured output,1.72,114.39,5.55 GB loaded,176,114,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P4,Hallucination-sensitive,2.61,116.02,5.55 GB loaded,282,238,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P5,Reasoning,6.13,114.38,5.55 GB loaded,680,496,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P6,Tone/persona,1.12,116.64,5.55 GB loaded,109,93,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P7,Comparison,3.29,115.56,5.55 GB loaded,360,313,,5.55 GB on GPU/VRAM
+llama3.2:3b,Llama,3.2B,Q4_K_M,Ollama,arm / 48.0 GB RAM,P8,Local model stress test,1.62,116.25,5.55 GB loaded,166,130,,5.55 GB on GPU/VRAM

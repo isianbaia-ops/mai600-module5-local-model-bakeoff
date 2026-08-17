@@ -1,0 +1,8 @@
+{
+  "Model": "llama3.2:3b",
+  "Model Family": "Llama",
+  "Parameters": "3.2B",
+  "Quantization": "Q4_K_M",
+  "Context Length": "131072 tokens",
+  "Disk Size": "1.88 GB"
+}

@@ -1,0 +1,11 @@
+{
+  "Runtime used": "Ollama",
+  "Operating System": "Darwin 25.4.0",
+  "CPU": "arm",
+  "Logical CPU cores": "18",
+  "RAM": "48.0 GB",
+  "GPU / VRAM": "See Processor field in benchmark_results.csv",
+  "Model storage location": "/Users/isianbaia/.ollama/models",
+  "Python version": "3.12.10",
+  "Ollama version": "ollama version is 0.32.14"
+}
